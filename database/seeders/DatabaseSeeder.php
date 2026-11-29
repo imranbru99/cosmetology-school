@@ -249,5 +249,7 @@ Staff: intake and clinic desk updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
